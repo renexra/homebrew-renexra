@@ -1,8 +1,8 @@
 cask "cooper-codex" do
-  version "26b9d76"
-  sha256 "2806856089ac972db3ebed65dcd51f91f1e1b7d9dec86571f4535e8e7745e7b7"
+  version "2026.12.06,1056682"
+  sha256 "18b69b5689c952e70e3a621efa3da39a9c2ca722e9e4369b03f8050dd9505ac3"
 
-  url "https://renexra.ai/cooper/downloads/cooper-codex-macos-arm64-#{version}.zip"
+  url "https://renexra.ai/cooper/downloads/cooper-codex-macos-arm64-#{version.csv.second}.zip"
   name "Cooper Codex"
   desc "Local daemon for Cooper coordination in Codex"
   homepage "https://renexra.ai/cooper/"
