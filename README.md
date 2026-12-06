@@ -7,12 +7,13 @@ brew install --cask renexra/renexra/cooper-codex
 ```
 
 The cask points to the same checksum-pinned archive as the direct download on
-[Renexra](https://renexra.ai/cooper/). The preview archive is unsigned and
-unnotarized. The cask leaves macOS security settings in place.
+[Renexra](https://renexra.ai/cooper/). The preview binary has an ad-hoc signature. It is neither Developer ID
+signed nor notarized. The cask leaves macOS security settings in place.
 
 Use **Connect Codex** in the selected Renexra workspace for enrollment and
 plugin setup. The cask installs the executable only. Enrollment is explicit,
 and the workspace profile lives outside Homebrew's install directory.
+Private staging also requires a separate operator-issued Access credential.
 
 When a newer version is available, stop the daemon, run
 `brew upgrade --cask renexra/renexra/cooper-codex`, and restart the daemon

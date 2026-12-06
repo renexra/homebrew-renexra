@@ -7,6 +7,7 @@ cask "cooper-codex" do
   desc "Local daemon for Cooper coordination in Codex"
   homepage "https://renexra.ai/cooper/"
 
+  depends_on :macos
   depends_on arch: :arm64
 
   binary "cooper-codex"
