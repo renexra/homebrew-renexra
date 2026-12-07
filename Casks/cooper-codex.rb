@@ -1,6 +1,6 @@
 cask "cooper-codex" do
-  version "2026.12.06,1056682"
-  sha256 "18b69b5689c952e70e3a621efa3da39a9c2ca722e9e4369b03f8050dd9505ac3"
+  version "2026.12.06,7c871ec"
+  sha256 "087b95a8b78044d04c7231903e6c1c821bbeffa59b3dcfd410cbda0b070feb87"
 
   url "https://renexra.ai/cooper/downloads/cooper-codex-macos-arm64-#{version.csv.second}.zip"
   name "Cooper Codex"
